@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "{64B90DA0-487F-DD8E-94E7-75A87EC42FFD}",
+	"EngineAssociation": "{2A147398-43CD-868D-BD6C-4AA365962E60}",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -10,6 +10,10 @@
 			"TargetAllowList": [
 				"Editor"
 			]
+		},
+		{
+			"Name": "Angelscript",
+			"Enabled": true
 		},
 		{
 			"Name": "AngelscriptEnhancedInput",

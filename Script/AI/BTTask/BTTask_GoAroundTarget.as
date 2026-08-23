@@ -2,8 +2,9 @@
 class UBTTask_GoAroundTarget : UBTTask_BlueprintBase {
 	UPROPERTY()
 	FBlackboardKeySelector AroundTarget;
-	private UBlackboardKeyType_Vector VectorObject = Cast<UBlackboardKeyType_Vector>(NewObject(Class.DefaultObject, UBlackboardKeyType_Vector, n"VectorType"));
-	default AroundTarget.AllowedTypes.Add(VectorObject);
+	// private UBlackboardKeyType_Vector VectorObject = Cast<UBlackboardKeyType_Vector>(NewObject(Class.DefaultObject, UBlackboardKeyType_Vector, n"VectorType"));
+	// default AroundTarget.AllowedTypes.Add(VectorObject);
+	default AroundTarget.AllowedTypes.Add(UBlackboardKeyType_Vector.DefaultObject);
 
 	UFUNCTION(BlueprintOverride)
 	void ExecuteAI(AAIController OwnerController, APawn ControlledPawn) {
@@ -28,3 +29,5 @@ class UBTTask_GoAroundTarget : UBTTask_BlueprintBase {
 		return true;
 	}
 }
+
+

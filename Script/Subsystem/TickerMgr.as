@@ -26,7 +26,7 @@ class UTickerMgr : UObject {
 		IDGenerator.Init(MAX_int32);
 	}
 
-	int32 CreateTicker(float Duration, FTickerDelegate OnTick, ETickerFuncType FuncType = 0, TArray<UObject> Params = TArray<UObject>()) {
+	int32 CreateTicker(float Duration, FTickerDelegate OnTick, ETickerFuncType FuncType, TArray<UObject> Params = TArray<UObject>()) {
 		FTicker Ticker;
 		Ticker.ID = IDGenerator.NextID();
 		Ticker.ElapsedTime = 0;

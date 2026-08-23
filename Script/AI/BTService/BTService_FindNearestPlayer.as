@@ -5,25 +5,24 @@
 
 class UBTService_FindNearestPlayer : UBTService_BlueprintBase {
 	// -------------------- Properties --------------------
-	private UBlackboardKeyType_Object ObjectObject = Cast<UBlackboardKeyType_Object>(NewObject(Class.DefaultObject, UBlackboardKeyType_Object, n"ObjectType"));
-	private UBlackboardKeyType_Bool BoolType = Cast<UBlackboardKeyType_Bool>(NewObject(Class.DefaultObject, UBlackboardKeyType_Bool, n"BoolType"));
-	private UBlackboardKeyType_Float FloatType = Cast<UBlackboardKeyType_Float>(NewObject(Class.DefaultObject, UBlackboardKeyType_Float, n"FloatType"));
+	// private UBlackboardKeyType_Bool BoolType = Cast<UBlackboardKeyType_Bool>(NewObject(Class.DefaultObject, UBlackboardKeyType_Bool, n"BoolType"));
+	// private UBlackboardKeyType_Float FloatType = Cast<UBlackboardKeyType_Float>(NewObject(Class.DefaultObject, UBlackboardKeyType_Float, n"FloatType"));
 
 	UPROPERTY()
 	FBlackboardKeySelector TargetToFollow;
-	default TargetToFollow.AllowedTypes.Add(ObjectObject);
+	default TargetToFollow.AllowedTypes.Add(UBlackboardKeyType_Object.DefaultObject);
 
 	UPROPERTY()
 	FBlackboardKeySelector IsHitReacting;
-	default IsHitReacting.AllowedTypes.Add(BoolType);
+	default IsHitReacting.AllowedTypes.Add(UBlackboardKeyType_Bool.DefaultObject);
 
 	UPROPERTY()
 	FBlackboardKeySelector CanRangeAttack;
-	default CanRangeAttack.AllowedTypes.Add(BoolType);
+	default CanRangeAttack.AllowedTypes.Add(UBlackboardKeyType_Bool.DefaultObject);
 
 	UPROPERTY()
 	FBlackboardKeySelector DistanceToTarget;
-	default DistanceToTarget.AllowedTypes.Add(FloatType);
+	default DistanceToTarget.AllowedTypes.Add(UBlackboardKeyType_Float.DefaultObject);
 
 	// -------------------- Functions --------------------
 
