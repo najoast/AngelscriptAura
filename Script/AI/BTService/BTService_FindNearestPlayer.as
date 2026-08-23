@@ -5,9 +5,6 @@
 
 class UBTService_FindNearestPlayer : UBTService_BlueprintBase {
 	// -------------------- Properties --------------------
-	// private UBlackboardKeyType_Bool BoolType = Cast<UBlackboardKeyType_Bool>(NewObject(Class.DefaultObject, UBlackboardKeyType_Bool, n"BoolType"));
-	// private UBlackboardKeyType_Float FloatType = Cast<UBlackboardKeyType_Float>(NewObject(Class.DefaultObject, UBlackboardKeyType_Float, n"FloatType"));
-
 	UPROPERTY()
 	FBlackboardKeySelector TargetToFollow;
 	default TargetToFollow.AllowedTypes.Add(UBlackboardKeyType_Object.DefaultObject);

@@ -11,7 +11,7 @@ void FTickerDelegate(float DeltaTime, float Percent, ETickerFuncType FuncType, T
 
 Ticker 由 TickMgr 管理，创建方法：
 ```cpp
-int32 CreateTicker(float Duration, FTickerDelegate OnTick, ETickerFuncType FuncType, TArray<UObject> Params = TArray<UObject>())
+int32 CreateTicker(float Duration, FTickerDelegate OnTick, ETickerFuncType FuncType = 0, TArray<UObject> Params = TArray<UObject>())
 ```
 
 返回的是 Ticker 的 ID，可以用来删除 Ticker。
